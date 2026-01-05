@@ -1,0 +1,33 @@
+const ALLOWED_EMAIL = "sfaulova@spskt.cz";
+const email1 = document.getElementById("email1");
+const email2 = document.getElementById("email2");
+const emailWarning = document.getElementById("emailWarning");
+
+function checkEmails() {
+  // kontrola shody
+  if (email1.value !== email2.value) {
+    emailWarning.textContent = "Emaily se neshodují!";
+    emailWarning.style.display = "block";
+    return false;
+  }
+
+  // kontrola konkrétní povolené adresy
+  if (email1.value !== ALLOWED_EMAIL) {
+    emailWarning.textContent =
+      "Je povolen pouze email: " + ALLOWED_EMAIL;
+    emailWarning.style.display = "block";
+    return false;
+  }
+
+  emailWarning.style.display = "none";
+  return true;
+}
+
+email1.addEventListener("input", checkEmails);
+email2.addEventListener("input", checkEmails);
+const title = document.getElementById("clubTitle");
+const hiddenText = document.getElementById("hiddenText");
+
+title.addEventListener("click", () => {
+  hiddenText.style.display = "block";
+});

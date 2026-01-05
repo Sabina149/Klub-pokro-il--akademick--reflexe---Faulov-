@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Přihláška</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Přihláška do klubu</h2>
+
+<form enctype="multipart/form-data">
+
+<label>Příjmení (povinné):
+<input type="text" required>
+</label>
+
+<label>Počet ukončených semestrů:
+<input type="number">
+</label>
+
+<label>Číslo oblíbených dveří:
+<input type="text" placeholder="UN533">
+</label>
+
+<label>Oblíbený typ matice:
+<select>
+    <option>symetrická</option>
+    <option>diagonální</option>
+    <option>náhodná</option>
+</select>
+</label>
+
+<label>Vztah ke kvadratickým formám:
+<input type="range" min="0" max="100" id="posuvnik">
+<span id="hodnota">50</span>
+</label>
+
+<label>Dokážu rozlišit:
+<select multiple>
+    <option>pozitivně definitní</option>
+    <option>semidefinitní</option>
+    <option>indefinitní</option>
+    <option>záleží na náladě</option>
+</select>
+</label>
+
+<label>Obrázek mého testu:
+<input type="file">
+</label>
+
+<label>Email (povinný):
+<input type="email" id="email1" required>
+</label>
+
+<label>Email pro kontrolu:
+<input type="email" id="email2" required>
+</label>
+
+<p id="warning"></p>
+
+<button type="submit">Odeslat přihlášku</button>
+<button type="reset">Reset</button>
+
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
